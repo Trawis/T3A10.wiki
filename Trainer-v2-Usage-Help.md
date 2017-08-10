@@ -59,9 +59,9 @@ Description of each option:
 - Increase print speed: Increase print speed by doubling it
 - More hosting deals: You get more hosting deals now, you don't need receptionist. *
 
-- * Deals are "spawned" at 9 and 15 o'clock if product meet some requirements**
+- * Deals are "spawned" at 9 and 15 o'clock if product meet some requirements *
 
-- ** (Active users are larger than 0, Product need hosting, Product doesn't have any hosting active and that product is not yours)
+- * (Active users are larger than 0, Product need hosting, Product doesn't have any hosting active and that product is not yours)
 
-- *** You get extra bonus for any active server deals (between 500$ and 50000$ per deal)
+- * You get extra bonus for any active server deals (between 500$ and 50000$ per deal)
 - Reduce internet cost: Reduce internet bills in half. This option may cause that you get lower hosting offers now.
