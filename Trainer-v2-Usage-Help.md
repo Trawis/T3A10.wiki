@@ -40,19 +40,28 @@ Description of each option:
 - Noise reduction: It's reducing employees and furniture noise to minimum
 - Room are always clean: Who need cleaners? Fire them with this option because rooms never get dirty again
 - Auto distribution deals: You get automatic distribution deals by force. You need servers.
+
  *if company has less than 10 million $, deal is 5%
+
  *if company has more than 10 million $ but less than 100 million $, deal is 10%
+
  *if company has more than 100 million $ but less than 250 million $, deal is 15%
+
  *if company has more than 250 million$ but less than 500 million $, deal is 20%
+
  *if company has more than 500 million $ but less than 1 billion $, deal is 25%
+
  *if company has more than 1 billion $, deal is 30%
 - Free print: Printing is now free
 - Free water & electricity: Reduce your bills with this option
 - Increase bookshelf skill: It's increasing skill that your employees gain when you have bookshelf in rooms
-- Increase courier capacity: Increase capacity for couriers by doublingit. From 54 to 110 boxes
+- Increase courier capacity: Increase capacity for couriers by doubling it. From 54 to 110 boxes
 - Increase print speed: Increase print speed by doubling it
 - More hosting deals: You get more hosting deals now, you don't need receptionist.
+
  *Deals are "spawned" at 9 and 15 o'clock if product meet some requirements**
+
  **(Active users are larger than 0, Product need hosting, Product doesn't have any hosting active and that product is not yours)
+
  ***You get extra bonus for any active server deals (between 500$ and 50000$ per deal)
 - Reduce internet cost: Reduce internet bills in half. This option may cause that you get lower hosting offers now.
